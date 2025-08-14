@@ -1,0 +1,120 @@
+@font-face {
+    font-family: cursed;
+    
+    src: url(./fonts/cursed-timer-ulil-font/CursedTimerUlil-Aznm.ttf);
+}
+
+body {
+    margin: 0;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin : 60px auto;
+    width: 600px;
+    height : 400px;
+    background-color: #1B244A;
+    
+}
+
+#home-container {
+    color:#EEEEEE;
+    margin : 35px 70px 250px 90px;
+    font-size:24px;
+    font-weight: 700;
+    
+}
+
+#away-container {
+    color:#EEEEEE;
+    margin : 35px 90px 250px 70px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.score-box {
+    width:120px;
+    height:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #080001;
+    border-radius: 5px;
+    
+
+}
+
+.score {
+    color :#F94F6D;
+    font-size: 80px;
+    font-family: cursed;
+  
+    
+}
+
+.home-buttons {
+   display:flex;
+   justify-content: center;
+   margin-top: 30px;
+   margin-left:-28px;
+   align-items: center;
+  
+}
+
+.away-buttons {
+   display:flex;
+   justify-content: center;
+   margin-top: 30px;
+   align-items: center;
+   width:120.5px;
+  
+}
+
+
+.btn {
+    padding:15px;
+    margin:3px;
+    color:#9AABD8;
+    background-color: #1B244A;
+    border: 2px solid #9AABD8;
+    border-radius:5px;
+    font-family: cursed;
+    font-size: 18px;
+}
+
+.btn:hover {
+    border:2px solid rgb(95, 223, 95);
+}
+
+#reset-btn {
+
+    display: block;
+    margin-top: 350px;
+    margin-bottom: 350px;
+    margin-left: -332px;
+    padding: 8px 16px;
+    font-family: cursed;
+    background-color: #F94F6D;
+    color:#EEEEEE;
+    font-size:20px;
+    font-weight: 700;
+    text-shadow: 0 0 5px black;
+    border: 1px solid #EEEEEE;
+    border-radius:5px;
+
+    
+}
+
+#reset-btn:hover {
+
+    color:#9AABD8;
+    background-color: #1B244A;
+    border: 1px solid #9AABD8;
+
+
+
+}
